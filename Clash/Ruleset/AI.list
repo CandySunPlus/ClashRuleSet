@@ -1,5 +1,5 @@
 # 内容：内容：AI平台-国外
-# 数量：47条
+# 数量：98条
 DOMAIN-KEYWORD,anthropic
 DOMAIN-KEYWORD,claude
 DOMAIN-KEYWORD,openai
@@ -50,3 +50,70 @@ DOMAIN-SUFFIX,openaiapi-site.azureedge.net
 DOMAIN-SUFFIX,perplexity.ai
 DOMAIN-SUFFIX,sora.com
 DOMAIN-SUFFIX,x.ai
+
+# 2026-12-23：国外 AI 服务与专用依赖补充；不添加通用云服务或国内域名。
+# Google Gemini / NotebookLM / Antigravity: https://antigravity.google/docs/business/networking/
+DOMAIN-SUFFIX,antigravity.google
+DOMAIN,cloudcode-pa.googleapis.com
+DOMAIN,daily-cloudcode-pa.googleapis.com
+DOMAIN,aicode.googleapis.com
+DOMAIN,businessaicode.googleapis.com
+DOMAIN,businessaicode.us.rep.googleapis.com
+DOMAIN,businessaicode.eu.rep.googleapis.com
+DOMAIN,businessaicode.mtls.googleapis.com
+DOMAIN,aiplatform.googleapis.com
+DOMAIN,aiplatform.us.rep.googleapis.com
+DOMAIN,aiplatform.eu.rep.googleapis.com
+DOMAIN,aiplatform.mtls.googleapis.com
+DOMAIN,discoveryengine.googleapis.com
+DOMAIN,us-discoveryengine.googleapis.com
+DOMAIN,eu-discoveryengine.googleapis.com
+DOMAIN,discoveryengine.mtls.googleapis.com
+DOMAIN,us-discoveryengine.mtls.googleapis.com
+DOMAIN,eu-discoveryengine.mtls.googleapis.com
+DOMAIN,antigravity-hub-auto-updater-974169037036.us-central1.run.app
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+
+# Google AI web backends (aligned with the existing ACL4SSR AI.list reference)
+DOMAIN,geminiweb-pa.clients.google.com
+DOMAIN,geminiweb-pa.clients6.google.com
+DOMAIN,notebooklm-pa.googleapis.com
+
+# OpenAI / ChatGPT: https://help.openai.com/en/articles/9247338
+DOMAIN-SUFFIX,oaistatsig.com
+DOMAIN,cdn.openaimerge.com
+
+# Anthropic / Claude Code short links: https://github.com/anthropics/claude-plugins-community
+DOMAIN-SUFFIX,clau.de
+
+# Grok / Grok Build (Cursor): https://docs.grok.com/x-subscription/sign-in-domains
+DOMAIN-SUFFIX,grok.com
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,grokipedia.com
+DOMAIN-SUFFIX,spacexsi.com
+DOMAIN-SUFFIX,cursor-cdn.com
+DOMAIN-SUFFIX,cursorapi.com
+DOMAIN-SUFFIX,cursorvm.com
+DOMAIN,agent-stores.s3.us-east-1.amazonaws.com
+DOMAIN,agent-stores.s3.amazonaws.com
+DOMAIN,cursor.blob.core.windows.net
+DOMAIN,anysphere-binaries.s3.us-east-1.amazonaws.com
+
+# GitHub Copilot: https://docs.github.com/en/copilot/reference/copilot-allowlist-reference
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN,copilot-telemetry.githubusercontent.com
+DOMAIN,origin-tracker.githubusercontent.com
+
+# Poe / Suno (recent mainland reachability measurements: https://en.greatfire.org/poe.com and https://en.greatfire.org/domain/suno.com)
+DOMAIN-SUFFIX,poe.com
+DOMAIN-SUFFIX,suno.com
+DOMAIN-SUFFIX,suno.ai
+
+# Hugging Face Hub / Spaces (including official model download endpoints): https://huggingface.co/docs/hub/main/models-downloading
+DOMAIN-SUFFIX,huggingface.co
+DOMAIN-SUFFIX,hf.co
+DOMAIN-SUFFIX,hf.space
+
+# ElevenAI / ElevenLabs: https://elevenlabs.io/docs/eleven-ai/troubleshooting
+DOMAIN-SUFFIX,11.ai
+DOMAIN-SUFFIX,elevenlabs.io
